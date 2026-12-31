@@ -1,0 +1,35 @@
+[
+ {
+  "version": "0.5.0",
+  "date": "December 31, 2026",
+  "title": "Three more realms",
+  "notes": [
+   "The Burning Depths are finished, with lava rivers, fire traps and the Infernal King",
+   "The Frozen Kingdom and the Void are open, each with its own foes, rooms, music, boss and loot",
+   "Every boss has an entrance, a farewell and something to say",
+   "A speedrun timer you can turn on in the options",
+   "The trader packs up when a fight starts",
+   "The launcher finds and installs new versions by itself"
+  ]
+ },
+ {
+  "version": "0.4.2",
+  "date": "December 30, 2026",
+  "title": "Treasure",
+  "notes": [
+   "90 weapons, armor pieces, charms and abilities",
+   "An inventory in the main menu and in the game",
+   "Coins, levels, a trader, treasure rooms and chests"
+  ]
+ },
+ {
+  "version": "0.3.0",
+  "date": "December 30, 2026",
+  "title": "The Guardian wakes",
+  "notes": [
+   "The first boss, with his own scene",
+   "A new dungeon under the Sanctuary",
+   "The installer"
+  ]
+ }
+]
