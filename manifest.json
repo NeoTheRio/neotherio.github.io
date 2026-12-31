@@ -1,12 +1,12 @@
 {
- "version": "0.5.0",
- "url": "https://github.com/NeoTheRio/neotherio.github.io/releases/download/v0.5.0/ShatteredRealms.zip",
- "size": 410300923,
- "sha256": "9c857e3058119c1e802c1d22795759f01103e273c6cc2011855fda67adb8f134",
- "unpacked": 557116876,
+ "version": "0.6.0",
+ "url": "https://github.com/NeoTheRio/neotherio.github.io/releases/download/v0.6.0/ShatteredRealms.zip",
+ "size": 431572154,
+ "sha256": "e628167dccdb520ae04473bcbff9ee56bd8e91f349ed7d27734b20e0ec42c7ac",
+ "unpacked": 579151326,
  "setup": "ShatteredRealmsSetup.exe",
  "launcher": {
   "url": "ShatteredRealmsSetup.exe",
-  "sha256": "75a363dc0d2c770465f179e27c7e3855922d65a9064c9e014fc03b41919cba71"
+  "sha256": "e42cfe162530919b7095c792c03ea9e67e8a93da45b50316953890963445f11c"
  }
 }

@@ -1,5 +1,20 @@
 [
  {
+  "version": "0.6.0",
+  "date": "December 31, 2026",
+  "title": "Seven at the fire",
+  "notes": [
+   "A new home, the Last Hearth, with a circle of light that takes you to the Sanctuary",
+   "44 quests from Odo the owl, with rewards and three new ones every day",
+   "Six new heroes to unlock, each with their own look, strengths and gear",
+   "The Forest Guardian speaks out loud, with a voice of his own",
+   "A blacksmith who upgrades your gear from +1 to +5",
+   "A skill tree: every level gives you a point to spend, and the levels you already have count too",
+   "A second background for the main menu, which you can switch at any time",
+   "Your old save carries on, and quests you had already earned are waiting to be collected"
+  ]
+ },
+ {
   "version": "0.5.0",
   "date": "December 31, 2026",
   "title": "Three more realms",
