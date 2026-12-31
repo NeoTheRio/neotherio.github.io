@@ -1,7 +1,20 @@
 [
  {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "date": "December 31, 2026",
+  "title": "Company at the fire",
+  "notes": [
+   "Play together online: up to four heroes, anywhere in the world",
+   "Host a game, read the six letter code to your friends, and they type it in. No account needed",
+   "Every fight, dungeon and boss works together, with tougher foes for bigger groups",
+   "Stand by a fallen friend to bring them back up",
+   "Everybody keeps their own hero, gear, loot, coins and quests",
+   "Playing alone is just as it was, and your old save carries on"
+  ]
+ },
+ {
+  "version": "0.6.0",
+  "date": "",
   "title": "Seven at the fire",
   "notes": [
    "A new home, the Last Hearth, with a circle of light that takes you to the Sanctuary",
