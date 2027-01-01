@@ -4,7 +4,7 @@
  "size": 440173493,
  "sha256": "f914a63eb97ab0f15832d57e10f4c197382c5b882c3779b83d2830e88a7a830c",
  "unpacked": 599266355,
- "setup": "ShatteredRealmsSetup.exe",
+ "setup": "https://github.com/NeoTheRio/neotherio.github.io/releases/download/v0.7.0/ShatteredRealmsSetup.exe",
  "launcher": {
   "url": "ShatteredRealmsSetup.exe",
   "sha256": "6d9331d33f999eeec5a619816beed332186ff424cf371ba21d385908b388ccd0"
